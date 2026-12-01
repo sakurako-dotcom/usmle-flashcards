@@ -52,5 +52,7 @@ const CARDS = [
   { subject: "Renal", front: "Type 1 (distal) RTA의 특징은?", back: "Alpha-intercalated cell의 H+ 분비 이상; urine pH > 5.5, hypokalemia, calcium phosphate stone 위험 증가" },
   { subject: "Renal", front: "Type 2 (proximal) RTA의 원인과 특징은?", back: "Proximal tubule의 HCO3- 재흡수 이상; Fanconi syndrome, acetazolamide와 연관, hypokalemia, hypophosphatemic rickets 위험" },
   { subject: "Renal", front: "Type 4 RTA의 원인과 칼륨 수치는?", back: "Hypoaldosteronism 또는 aldosterone resistance; hyperkalemia, ammoniagenesis 감소, urine pH < 5.5" },
-  { subject: "Renal", front: "Loop diuretic (furosemide)의 작용 부위와 대표 부작용은?", back: "Thick ascending limb의 Na+/K+/2Cl- cotransporter 억제; ototoxicity, hypokalemia, hypocalcemia, gout, sulfa allergy (OH DANGG)" }
+  { subject: "Renal", front: "Loop diuretic (furosemide)의 작용 부위와 대표 부작용은?", back: "Thick ascending limb의 Na+/K+/2Cl- cotransporter 억제; ototoxicity, hypokalemia, hypocalcemia, gout, sulfa allergy (OH DANGG)" },
+  { subject: "Renl", front: "Prerenal azotemia의 BUN/Cr 비와 FENa는?", back: "" },
+  { subjet: "Renal", front: "오타 카드", back: "x" }
 ];
