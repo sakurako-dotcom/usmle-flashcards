@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>USMLE 플래시카드</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>USMLE 플래시카드</h1>
+    <p class="sub">Step 1 high-yield 복습</p>
+  </header>
+
+  <main>
+    <div class="toolbar">
+      <label>과목
+        <select id="subject"></select>
+      </label>
+      <button id="shuffle" class="ghost">섞기</button>
+      <button id="reviewUnknown" class="ghost">모름만 복습</button>
+      <button id="reset" class="ghost">기록 초기화</button>
+    </div>
+
+    <div class="stats">
+      <span id="progress"></span>
+      <span>알고 있음 <strong id="knownCount">0</strong></span>
+      <span>모름 <strong id="unknownCount">0</strong></span>
+    </div>
+
+    <div class="card-wrap" id="cardWrap" tabindex="0" aria-label="카드를 누르면 뒤집힙니다">
+      <div class="card" id="card">
+        <div class="face front">
+          <span class="tag" id="tagFront"></span>
+          <p id="front"></p>
+          <span class="hint">눌러서 정답 보기 (Space)</span>
+        </div>
+        <div class="face back">
+          <span class="tag" id="tagBack"></span>
+          <p id="back"></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="prev" class="ghost">이전</button>
+      <button id="unknown" class="bad">모름 (1)</button>
+      <button id="known" class="good">알고 있음 (2)</button>
+      <button id="next" class="ghost">다음</button>
+    </div>
+    <p class="keys">단축키: Space 뒤집기, 좌우 화살표 이동, 1 모름, 2 알고 있음</p>
+  </main>
+
+  <script src="cards.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
