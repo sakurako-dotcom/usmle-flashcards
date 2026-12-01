@@ -25,3 +25,14 @@ USMLE Step 1 high-yield 내용을 복습하는 간단한 웹 플래시카드입�
 - `style.css`: 디자인과 카드 뒤집기 애니메이션
 - `app.js`: 카드 넘기기, 알고/모름 기록 로직
 - `cards.js`: 카드 데이터
+
+## 자동 검사 (GitHub Actions)
+
+PR이 올라오면 `scripts/validate-cards.js`가 자동으로 실행되어 카드 형식을 검사합니다.
+
+- `subject`, `front`, `back` 세 항목이 모두 있고 비어 있지 않은지
+- 오타 등으로 알 수 없는 항목이 섞이지 않았는지
+- 과목명이 허용 목록(`ALLOWED_SUBJECTS`)에 있는지
+- 같은 질문이 중복되지 않았는지
+
+통과하면 PR에 초록 체크, 실패하면 빨간 X가 표시됩니다. 내 컴퓨터에서 미리 확인하려면 `node scripts/validate-cards.js`를 실행하면 됩니다.
